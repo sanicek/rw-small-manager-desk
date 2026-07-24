@@ -77,6 +77,6 @@ candidate sheet. Only approved game-ready PNGs enter the tracked package tree.
 
 ## License
 
-Project code and the included Sanicek maker badge are available under the MIT
+Project code and the included Sanicek S logo are available under the MIT
 license. Add `THIRD_PARTY_NOTICES.md` if redistributed content later requires
 attribution or carries a different license.
