@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Reserved for the inactive optional C# scaffold. -->
+  <SmallManagerDesk_SettingsCategory>Small Manager Desk</SmallManagerDesk_SettingsCategory>
+  <SmallManagerDesk_EnableDeskResize>Enable compact manager desks</SmallManagerDesk_EnableDeskResize>
+</LanguageData>

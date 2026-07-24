@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Small Manager Desk</name>
+  <author>Sanicek</author>
+  <packageId>sanicek.smallmanagerdesk</packageId>
+  <modVersion>0.1.0</modVersion>
+  <url>https://github.com/sanicek/rw-small-manager-desk</url>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>
+Small Manager Desk is being prepared to resize Colony Manager Redux's basic
+manager desk and manager desk to compact 1x1 footprints.
+
+This initial project setup does not implement that gameplay behavior yet.
+  </description>
+  <modDependencies>
+    <li>
+      <packageId>ilyvion.colonymanagerredux</packageId>
+      <displayName>Colony Manager Redux</displayName>
+      <downloadUrl>https://github.com/ilyvion/colony-manager-redux</downloadUrl>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3310027356</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>ilyvion.colonymanagerredux</li>
+  </loadAfter>
+</ModMetaData>
